@@ -20,12 +20,19 @@ The workbook is organized into a summary dashboard plus six supporting pivot-tab
 
 
 Dashboard — central view with 5 live KPI cards and 6 charts summarizing the analysis below
+
 KPI Pivots — source pivot tables driving the dashboard's headline metrics
+
 Total Pay by Year — year-over-year total pay trend, 2013–2022
+
 Pay Structure by Year — breakdown of pay into Regular Pay, Overtime, Benefits, Retirement Contributions, and Other Pay by year
+
 Total Pay by Department — total pay ranked across all city departments (Police, Fire, Water & Power, Airports, Sanitation, and 40+ others)
+
 Employee Type Breakdown — headcount split by employment type (Full-Time, Part-Time, Per-Event)
+
 Total Pay by Gender — pay distribution by gender by year
+
 Top 10 Job Title by Payroll — highest-cost job titles by total pay and by overtime pay
 
 
@@ -33,8 +40,11 @@ Key Insights
 
 
 Total pay grew from $4.69B in 2013 to a peak of $6.64B in 2020, before declining in 2022 (data for 2022 appears partial/incomplete in the source).
+
 Police, Water & Power, and Fire are the three largest cost centers by department, together accounting for the majority of total city payroll.
+
 Overtime pay makes up roughly 11.5% of total pay citywide, concentrated heavily in Police and Fire job titles (e.g., Police Officer II/III, Firefighter III).
+
 Full-time employees make up ~72% of headcount, with part-time and per-event roles making up the remainder.
 
 
